@@ -29,7 +29,7 @@ function App() {
       title: "NOSSA LOCALIZAÇÃO",
       subtitle: "Venha viver a experiência do Rei",
       icon: <MapPin size={36} />,
-      link: "https://maps.google.com"
+      link: "https://maps.app.goo.gl/dDPfmkiUSBDnE5kd7"
     }
   ];
 
@@ -40,6 +40,9 @@ function App() {
       <div className="absolute top-[-100px] left-[-100px] w-[400px] h-[400px] bg-pink-500/20 rounded-full blur-[120px]" />
 
       <div className="absolute bottom-[-100px] right-[-100px] w-[400px] h-[400px] bg-yellow-400/20 rounded-full blur-[120px]" />
+
+      {/* TEXTURA */}
+      <div className="absolute inset-0 opacity-10 bg-[radial-gradient(#ffffff_1px,transparent_1px)] [background-size:25px_25px]"></div>
 
       {/* CONTEÚDO */}
       <div className="relative z-10 flex flex-col items-center px-5 py-10">
